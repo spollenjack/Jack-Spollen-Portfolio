@@ -51,14 +51,15 @@ p + p { margin-top: 1em; }
 .menu-btn svg { width: 24px; height: 24px; }
 
 /* footer (v3) */
-.site-footer { background: var(--ink); color: var(--paper); padding: 120px 0 40px; }
+.site-footer { background: var(--ink); color: var(--paper); padding: 120px 0 40px; min-height: calc(100vh - var(--header)); min-height: calc(100svh - var(--header)); display: flex; }
+.site-footer .inner { display: flex; flex-direction: column; }
 .site-footer .inner { width: min(1120px, 100% - 48px); margin: 0 auto; }
 .site-footer h2 { font-size: 64px; line-height: 1.04; font-weight: 700; letter-spacing: -0.01em; }
-.contacts { margin-top: 48px; display: grid; gap: 12px; }
+.contacts { margin: 48px 0 64px; display: grid; gap: 12px; }
 .contacts a { display: inline-flex; align-items: center; gap: 30px; font-size: 18px; }
 .contacts a:hover span { text-decoration: underline; text-underline-offset: 4px; }
 .contacts svg { width: 43px; height: 43px; padding: 10px; color: var(--accent); flex: none; }
-.footer-bar { margin-top: 129px; border-top: 1px solid var(--grey); padding-top: 32px; font-size: 14px; color: var(--line); }
+.footer-bar { margin-top: auto; border-top: 1px solid var(--grey); padding-top: 32px; font-size: 14px; color: var(--line); }
 
 /* home */
 .hero { padding: 96px 0 72px; }
@@ -139,7 +140,7 @@ p + p { margin-top: 1em; }
   .site-footer { padding: 72px 0 32px; }
   .site-footer h2 { font-size: 36px; }
   .contacts a { font-size: 15px; gap: 12px; word-break: break-all; }
-  .footer-bar { margin-top: 56px; }
+  .contacts { margin-bottom: 56px; }
   .hero { padding: 56px 0 48px; }
   .flag-img { aspect-ratio: 4 / 3; }
   .flag-cap { flex-direction: column; gap: 4px; }
@@ -176,7 +177,6 @@ p + p { margin-top: 1em; }
 <a class="button" href="#work">See my projects</a>
 </div></section>
 <section class="flagship" aria-label="Flagship project">
-<div class="wrap flag-label"><p class="small grey">Flagship project</p></div>
 <a class="flag-img" href="#daylight"><img src="images/flagship.jpg" alt="DayLight mounted on a bedroom wall"></a>
 <div class="wrap flag-cap"><a class="h3" href="#daylight">DayLight, a light board for rebuilding habits</a><p class="small grey">1st Place, NIBS Worldwide Business Plan Competition 2026</p></div>
 </section>
@@ -237,7 +237,7 @@ p + p { margin-top: 1em; }
 </main>
 <main class="view" id="foroige" data-title="Foróige Frames | Jack Spollen" hidden>
 <section class="intro"><div class="wrap grid">
-<div class="text"><a class="back" href="#work">← Back to all projects</a><h1 class="h1">Foróige Frames</h1><p class="lead">A social interaction system designed to transform individual phone use into shared participation.</p><p class="lead">Young people often interact with phones individually even in group settings. Foróige Frames introduces controlled limitations to phone functionality so participation requires cooperation. Each participant receives only part of the interaction capability. The full experience emerges only through social coordination.</p><dl class="meta"><div><dt>Module</dt><dd>Client projects</dd></div><div><dt>Time</dt><dd>3 months</dd></div><div><dt>Team</dt><dd>4 designers</dd></div><div><dt>Focus</dt><dd>Interaction, behaviour design</dd></div></dl></div>
+<div class="text"><a class="back" href="#work">← Back to all projects</a><h1 class="h1">Foróige Frames</h1><p class="lead" style=max-width:543px>A social interaction system designed to transform individual phone use into shared participation.</p><p class="lead" style=max-width:640px>Young people often interact with phones individually even in group settings. Foróige Frames introduces controlled limitations to phone functionality so participation requires cooperation. Each participant receives only part of the interaction capability. The full experience emerges only through social coordination.</p><dl class="meta"><div><dt>Module</dt><dd>Client projects</dd></div><div><dt>Time</dt><dd>3 months</dd></div><div><dt>Team</dt><dd>4 designers</dd></div><div><dt>Focus</dt><dd>Interaction, behaviour design</dd></div></dl></div>
 <div class="hero-img cutout"><img src="images/foroige-hero.png" alt="Foróige Frames lens render"></div>
 </div></section>
 <nav class="subnav" aria-label="Sections"><div class="wrap row"><a href="#foroige/problem" data-sec="problem" class=on>Problem and insight</a><a href="#foroige/constraints" data-sec="constraints">Constraints</a><a href="#foroige/outcome" data-sec="outcome">Outcome and reflection</a></div></nav>
